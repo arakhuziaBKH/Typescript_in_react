@@ -1,0 +1,23 @@
+main {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+p {
+  color: #475569;
+  font-size: 18px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
