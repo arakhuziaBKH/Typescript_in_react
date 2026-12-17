@@ -177,3 +177,13 @@ async function showUsers(){
         console.log(user.email);
     });
 }
+
+
+// Generic Function with arrow function 
+// Structure 
+const grnArrowFunc = <T,>(value: T):T => {
+    return value
+};
+const stringArrowGeneric = grnArrowFunc("Ali");
+const numArrowGeneric = grnArrowFunc(100);
+const boolArrowGeneric = grnArrowFunc(true);
